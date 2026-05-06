@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "next_id": 9
+  },
+  "transactions": [
+    {
+      "amount": 45.5,
+      "category": "food",
+      "desc": "Lunch at cafe",
+      "type": "expense",
+      "date": "2026-05-04",
+      "id": 1
+    },
+    {
+      "amount": 3000.0,
+      "category": "salary",
+      "desc": "Monthly salary",
+      "type": "income",
+      "date": "2026-05-04",
+      "id": 2
+    },
+    {
+      "amount": 85.2,
+      "category": "food",
+      "desc": "Groceries",
+      "type": "expense",
+      "date": "2026-05-04",
+      "id": 3
+    },
+    {
+      "amount": 1500.0,
+      "category": "rent",
+      "desc": "Monthly rent",
+      "type": "expense",
+      "date": "2026-05-04",
+      "id": 4
+    },
+    {
+      "amount": 60.0,
+      "category": "transport",
+      "desc": "Bus pass",
+      "type": "expense",
+      "date": "2026-05-04",
+      "id": 5
+    },
+    {
+      "amount": 120.0,
+      "category": "utilities",
+      "desc": "Electric bill",
+      "type": "expense",
+      "date": "2026-05-04",
+      "id": 6
+    },
+    {
+      "amount": 40.0,
+      "category": "entertainment",
+      "desc": "Netflix and games",
+      "type": "expense",
+      "date": "2026-05-04",
+      "id": 7
+    },
+    {
+      "amount": 200.0,
+      "category": "shopping",
+      "desc": "New shoes",
+      "type": "expense",
+      "date": "2026-05-04",
+      "id": 8
+    }
+  ],
+  "limits": {
+    "food": 100.0
+  }
+}
