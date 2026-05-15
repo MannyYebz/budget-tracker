@@ -1,5 +1,5 @@
 import argparse
-from budget_tracker.commands import add, list_transactions, summary, export, set_limit, chart
+from budget_tracker_mannyyebz.commands import add, list_transactions, summary, export, set_limit, chart
 
 
 def main():
